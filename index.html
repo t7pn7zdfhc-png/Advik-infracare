@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advik Infracare | Waterproofing, Property Care &amp; Pricing in Gurugram</title>
+  <meta name="description" content="Advik Infracare offers waterproofing, wall and ceiling dampness restoration, building care, and indicative pricing in Gurugram &amp; Delhi NCR. Call +91 8700660781." />
+  <style>
+    :root {
+      --navy: #0f2537;
+      --navy-dark: #091824;
+      --teal: #0d7377;
+      --teal-light: #e6f4f4;
+      --amber: #d97706;
+      --amber-hover: #b45309;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #1e293b;
+      --muted: #5b6b82;
+      --border: #e2e8f0;
+      --whatsapp: #16a34a;
+      --whatsapp-hover: #15803d;
+      --radius: 16px;
+      --shadow: 0 14px 36px rgba(15, 37, 55, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    /* Top Utility Bar */
+    .topbar {
+      background: var(--navy-dark);
+      color: #e2e8f0;
+      font-size: 0.88rem;
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .topbar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .topbar-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .topbar-links a:hover {
+      color: #fbbf24;
+    }
+
+    /* Main Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 86px;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .brand-name {
+      font-size: 1.42rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--navy);
+    }
+
+    .brand-tag {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--teal);
+      font-weight: 700;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      font-weight: 500;
+      font-size: 0.94rem;
+    }
+
+    .nav-links a:hover {
+      color: var(--teal);
+    }
+
+    .nav-actions {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: var(--amber);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--amber-hover);
+    }
+
+    .btn-teal {
+      background: var(--teal);
+      color: #ffffff;
+    }
+
+    .btn-teal:hover {
+      background: #095c5f;
+    }
+
+    .btn-whatsapp {
+      background: var(--whatsapp);
+      color: #ffffff;
+    }
+
+    .btn-whatsapp:hover {
+      background: var(--whatsapp-hover);
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 58%, #154360 100%);
+      color: #ffffff;
+      padding: 100px 0;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.88fr;
+      gap: 52px;
+      align-items: start;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(251, 191, 36, 0.16);
+      color: #fde68a;
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.15rem, 4vw, 3.2rem);
+      line-height: 1.15;
+      font-weight: 800;
+      margin-bottom: 22px;
+    }
+
+    .hero p {
+      color: #cbd5e1;
+      font-size: 1.06rem;
+      margin-bottom: 32px;
+      max-width: 600px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 38px;
+    }
+
+    .trust-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      padding-top: 26px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .trust-item strong {
+      display: block;
+      font-size: 1.02rem;
+      color: #ffffff;
+      margin-bottom: 3px;
+    }
+
+    .trust-item span {
+      font-size: 0.85rem;
+      color: #94a3b8;
+    }
+
+    /* Quick Contact Card in Hero */
+    .lead-card {
+      background: var(--surface);
+      color: var(--text);
+      border-radius: var(--radius);
+      padding: 34px;
+      box-shadow: var(--shadow);
+    }
+
+    .lead-card h2 {
+      font-size: 1.32rem;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    .lead-card p {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 24px;
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--navy);
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid #cbd5e1;
+      border-radius: 9px;
+      font-family: inherit;
+      font-size: 0.94rem;
+      color: var(--text);
+      background: #fff;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: 2px solid var(--teal);
+      border-color: var(--teal);
+    }
+
+    .form-note {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 14px;
+      text-align: center;
+    }
+
+    /* Sections */
+    section {
+      padding: 104px 0;
+    }
+
+    .section-header {
+      max-width: 740px;
+      margin-bottom: 52px;
+    }
+
+    .section-eyebrow {
+      color: var(--teal);
+      font-weight: 700;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      margin-bottom: 8px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.7rem, 3vw, 2.35rem);
+      color: var(--navy);
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+
+    .section-header p {
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+
+    /* Cards Grid */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: 0 4px 18px rgba(15, 37, 55, 0.04);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card-thumb {
+      width: 100%;
+      height: 195px;
+      object-fit: cover;
+      display: block;
+      background: #e2e8f0;
+    }
+
+    .card-body {
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+      gap: 18px;
+    }
+
+    .card-num {
+      font-size: 0.76rem;
+      font-weight: 800;
+      color: var(--teal);
+      background: var(--teal-light);
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .card h3 {
+      font-size: 1.18rem;
+      color: var(--navy);
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+
+    .card p {
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+
+    .card-price-tag {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-top: 12px;
+    }
+
+    .card-link {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--teal);
+    }
+
+    .process-bg {
+      background: #f1f5f9;
+    }
+
+    /* Pricing Table */
+    .table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.92rem;
+    }
+
+    th, td {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      background: #f1f5f9;
+      color: var(--navy);
+      font-weight: 700;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .areas-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 32px;
+    }
+
+    .area-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+    }
+
+    .area-box h3 {
+      color: var(--navy);
+      margin-bottom: 18px;
+      font-size: 1.15rem;
+    }
+
+    .chip-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .chip {
+      background: #f1f5f9;
+      color: var(--text);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 500;
+    }
+
+    .contact-cta {
+      background: var(--navy);
+      color: #fff;
+      border-radius: 18px;
+      padding: 52px 44px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .contact-cta h2 {
+      font-size: 1.85rem;
+      margin-bottom: 10px;
+    }
+
+    .contact-cta p {
+      color: #cbd5e1;
+      max-width: 580px;
+    }
+
+    .cta-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    footer {
+      background: var(--navy-dark);
+      color: #94a3b8;
+      padding: 46px 0;
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    footer strong {
+      color: #ffffff;
+    }
+
+    .floating-bar {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 200;
+      display: flex;
+      gap: 12px;
+    }
+
+    @media (max-width: 980px) {
+      .hero-grid,
+      .grid-3,
+      .areas-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 0 20px;
+      }
+
+      section {
+        padding: 76px 0;
+      }
+
+      .hero {
+        padding: 72px 0;
+      }
+
+      .trust-strip {
+        grid-template-columns: 1fr;
+      }
+
+      .floating-bar {
+        left: 14px;
+        right: 14px;
+        bottom: 14px;
+      }
+
+      .floating-bar .btn {
+        flex: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Gurugram &amp; NCR · Waterproofing, Property Care &amp; Pricing</span>
+      <div class="topbar-links">
+        <a href="tel:+918700660781">Call: <strong>+91 8700660781</strong></a>
+        <a href="https://wa.me/918700660781?text=Hello%20Advik%20Infracare%2C%20I%20need%20service%20details%20and%20pricing%20in%20Gurugram." target="_blank" rel="noopener">WhatsApp Chat</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header>
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <span class="brand-name">Advik Infracare</span>
+        <span class="brand-tag">Waterproofing &amp; Property Solutions</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#waterproofing">Waterproofing</a>
+        <a href="#property-care">Property &amp; Care</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#areas">Areas</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="tel:+918700660781" class="btn btn-teal">Call 8700660781</a>
+        <a href="#book-inspection" class="btn btn-primary">Free Inspection</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero + Quick Inquiry -->
+  <section class="hero" id="book-inspection">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">Gurugram &amp; NCR · Direct Line 8700660781</span>
+        <h1>Waterproofing, Property Care &amp; Clear Gurugram Pricing</h1>
+        <p>
+          Advik Infracare provides structural waterproofing, damp-wall restoration, and property &amp; facility care services across Gurugram—backed by clear scope estimates and direct support on +91 8700660781.
+        </p>
+
+        <div class="hero-cta-row">
+          <a href="tel:+918700660781" class="btn btn-primary">Call Now: +91 8700660781</a>
+          <a href="https://wa.me/918700660781?text=Hi%20Advik%20Infracare%2C%20please%20share%20a%20quote%20and%20book%20a%20visit." target="_blank" rel="noopener" class="btn btn-whatsapp">Chat on WhatsApp</a>
+        </div>
+
+        <div class="trust-strip">
+          <div class="trust-item">
+            <strong>Free Site Survey</strong>
+            <span>Moisture &amp; leak check</span>
+          </div>
+          <div class="trust-item">
+            <strong>Indicative Rates</strong>
+            <span>Transparent starting ranges</span>
+          </div>
+          <div class="trust-item">
+            <strong>Direct Response</strong>
+            <span>Call or WhatsApp 8700660781</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Easy Callback / WhatsApp Form -->
+      <div class="lead-card">
+        <h2>Request Quote or Inspection</h2>
+        <p>Send your requirements directly to <strong>+91 8700660781</strong> via WhatsApp or call us.</p>
+        <form id="inquiryForm">
+          <div class="form-group">
+            <label for="customerName">Your Name</label>
+            <input type="text" id="customerName" name="customerName" placeholder="Enter your name" required />
+          </div>
+          <div class="form-group">
+            <label for="customerPhone">Phone Number</label>
+            <input type="tel" id="customerPhone" name="customerPhone" placeholder="10-digit mobile number" required />
+          </div>
+          <div class="form-group">
+            <label for="serviceSelect">Service Needed</label>
+            <select id="serviceSelect" name="serviceSelect">
+              <option value="Basement Waterproofing">Basement Waterproofing</option>
+              <option value="Roof & Terrace Waterproofing">Roof &amp; Terrace Waterproofing</option>
+              <option value="Bathroom & Wet Area Tanking">Bathroom &amp; Wet Area Tanking</option>
+              <option value="Foundation Crack Repair (PU / Epoxy)">Foundation Crack Repair (PU / Epoxy)</option>
+              <option value="Water Tank Waterproofing">Water Tank Waterproofing</option>
+              <option value="Damp Wall & Plaster Restoration">Damp Wall &amp; Plaster Restoration</option>
+              <option value="Exterior Facade & Weather Coating">Exterior Facade &amp; Weather Coating</option>
+              <option value="Plumbing & Drainage Leak Care">Plumbing &amp; Drainage Leak Care</option>
+              <option value="Tile Grout & Joint Sealing">Tile Grout &amp; Joint Sealing</option>
+              <option value="Pre-Monsoon Property Checkup">Pre-Monsoon Property Checkup</option>
+              <option value="Custom Property & Facility Desk">Custom Property &amp; Facility Desk</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="locationNote">Gurugram Area &amp; Approx. Size</label>
+            <textarea id="locationNote" name="locationNote" rows="2" placeholder="e.g., DLF Phase 3, terrace seepage or wall repair"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Send via WhatsApp to 8700660781</button>
+          <p class="form-note">Direct call anytime: <a href="tel:+918700660781" style="color: var(--teal); font-weight: 700;">+91 8700660781</a></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Waterproofing Services -->
+  <section id="waterproofing">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">Core Waterproofing Systems</div>
+        <h2>Structural &amp; Surface Waterproofing</h2>
+        <p>Targeted systems for basements, roofs, terraces, wet zones, cracks, and water tanks across Gurugram.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <img class="card-thumb" src="https://rccwaterproofing.com/wp-content/uploads/2020/03/C0351-0002.png" alt="Basement waterproofing interior and exterior treatment" />
+          <div class="card-body">
+            <div>
+              <span class="card-num">01 · BASEMENT</span>
+              <h3>Basement Waterproofing</h3>
+              <p>Interior tanking, exterior barriers, cavity drainage, and dampness control for cellars and parking levels.</p>
+              <div class="card-price-tag">Indicative: ₹80 – ₹200 / sq ft</div>
+            </div>
+            <a href="#book-inspection" class="card-link" onclick="selectService('Basement Waterproofing')">Book Basement Check →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card-thumb" src="https://www.junaimei.cn/assets/images/applications/roof-waterproofing-construction.webp" alt="Roof and terrace waterproofing application" />
+          <div class="card-body">
+            <div>
+              <span class="card-num">02 · ROOF &amp; TERRACE</span>
+              <h3>Roof &amp; Terrace Waterproofing</h3>
+              <p>Torch-on membrane, liquid PU, and walkable deck coatings laid over prepared slabs and drainage outlets.</p>
+              <div class="card-price-tag">Indicative: ₹65 – ₹175 / sq ft</div>
+            </div>
+            <a href="#book-inspection" class="card-link" onclick="selectService('Roof & Terrace Waterproofing')">Book Roof / Terrace Check →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card-thumb" src="https://multichemgroup.net/wp-content/uploads/2025/12/Injection-grouting-sealing-concrete-cracks-768x595.webp" alt="Foundation crack injection and wet area waterproofing" />
+          <div class="card-body">
+            <div>
+              <span class="card-num">03 · CRACKS, WET ZONES &amp; TANKS</span>
+              <h3>Crack Repair, Wet Areas &amp; Tanks</h3>
+              <p>PU/epoxy crack injection, under-tile bathroom tanking, and potable-safe water tank coatings.</p>
+              <div class="card-price-tag">Indicative: ₹45 – ₹150 / sq ft (or per job)</div>
+            </div>
+            <a href="#book-inspection" class="card-link" onclick="selectService('Foundation Crack Repair (PU / Epoxy)')">Book Technical Check →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Additional Property & Facility Services -->
+  <section id="property-care" class="process-bg">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">Additional Property &amp; Facility Services</div>
+        <h2>More Services for Homes, Buildings &amp; Facilities</h2>
+        <p>Expanded property care services in Gurugram—covering wall restoration, exterior coatings, joint sealing, and custom service requests.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <img class="card-thumb" src="https://www.nipponpaint.com.my/wp-content/uploads/2025/01/tips-guides-painting-over-water-leakage-stains-scaled.webp" alt="Damp wall and plaster restoration" />
+          <div class="card-body">
+            <div>
+              <span class="card-num">WALL CARE</span>
+              <h3>Damp Wall &amp; Plaster Restoration</h3>
+              <p>Removes salt efflorescence, blistering paint, and damp plaster followed by breathable sealing and finish.</p>
+              <div class="card-price-tag">Indicative: ₹35 – ₹95 / sq ft</div>
+            </div>
+            <a href="#book-inspection" class="card-link" onclick="selectService('Damp Wall & Plaster Restoration')">Get Wall Care Quote →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card-thumb" src="https://ammaragency.com/wp-content/uploads/2023/10/construction-worker-coating-epoxy-paint-roof-slab-water-proof-protection_33835-463.jpg" alt="Exterior facade and weather coating" />
+          <div class="card-body">
+            <div>
+              <span class="card-num">EXTERIOR CARE</span>
+              <h3>Exterior Facade &amp; Weather Coating</h3>
+              <p>Protects outer walls and parapets against sun exposure, dust, and driving rain across Gurugram seasons.</p>
+              <div class="card-price-tag">Indicative: ₹30 – ₹85 / sq ft</div>
+            </div>
+            <a href="#book-inspection" class="card-link" onclick="selectService('Exterior Facade & Weather Coating')">Get Facade Quote →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card-thumb" src="https://cdn-mcwp.mytyles.com/public/blogs/images/d30ec7-523f-de6a-4e3d-12c1d8fcca/Which%20Bathroom%20Areas%20Need%20the%20Most%20Attention.webp" alt="Plumbing, drainage and tile joint sealing" />
+          <div class="card-body">
+            <div>
+              <span class="card-num">LEAK &amp; JOINT CARE</span>
+              <h3>Plumbing, Drain &amp; Tile Joint Sealing</h3>
+              <p>Addresses pipe-sleeve seepage, floor trap joints, and tile grout gaps that cause recurring dampness.</p>
+              <div class="card-price-tag">Indicative: ₹1,500 – ₹6,500 / spot</div>
+            </div>
+            <a href="#book-inspection" class="card-link" onclick="selectService('Plumbing & Drainage Leak Care')">Book Leak &amp; Joint Fix →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card-thumb" src="https://www.permagard.co.uk/media/wysiwyg/Damp_proofing_membrane_opt.jpg" alt="Tile grout and joint sealing" />
+          <div class="card-body">
+            <div>
+              <span class="card-num">SURFACE SEALING</span>
+              <h3>Tile Grout &amp; Expansion Joint Sealing</h3>
+              <p>Re-grouting and flexible joint sealing for balconies, patios, and tiled floors exposed to water.</p>
+              <div class="card-price-tag">Indicative: ₹25 – ₹75 / sq ft</div>
+            </div>
+            <a href="#book-inspection" class="card-link" onclick="selectService('Tile Grout & Joint Sealing')">Book Joint Sealing →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card-thumb" src="https://images.bergerpaints.com/s3fs-public/inline-images/Surface%20Preparation_0.png?VersionId=gSfXl6VBAwRkd.H952NRBG3uA9QS9DRv&format=webp&width=1920&quality=75" alt="Pre-monsoon property checkup and maintenance" />
+          <div class="card-body">
+            <div>
+              <span class="card-num">PREVENTIVE CARE</span>
+              <h3>Pre-Monsoon Property Checkup</h3>
+              <p>Inspects terrace drains, expansion joints, and damp-prone walls before heavy rain arrives.</p>
+              <div class="card-price-tag">Indicative: ₹2,500 – ₹9,000 / visit</div>
+            </div>
+            <a href="#book-inspection" class="card-link" onclick="selectService('Pre-Monsoon Property Checkup')">Schedule Checkup →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card-thumb" src="https://images.bergerpaints.com/s3fs-public/2026-05/Main%20thumbnail_1.png?VersionId=UzxPNwvaucdZZg2KeE4XZbRaRQO8Z4RG&format=webp&width=3840&quality=75" alt="Custom property and facility service desk" />
+          <div class="card-body">
+            <div>
+              <span class="card-num">CUSTOM DESK</span>
+              <h3>Custom Property &amp; Service Request</h3>
+              <p>Have a specific service from your list or need multi-area property support? Call or WhatsApp 8700660781.</p>
+              <div class="card-price-tag">Indicative: Free quote after scope check</div>
+            </div>
+            <a href="https://wa.me/918700660781?text=Hello%20Advik%20Infracare%2C%20I%20need%20a%20custom%20service%20and%20price%20estimate%20in%20Gurugram." target="_blank" rel="noopener" class="card-link">Ask on WhatsApp →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Indicative Pricing Table -->
+  <section id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">Indicative Gurugram Pricing</div>
+        <h2>Estimated Rates Across Waterproofing &amp; Care</h2>
+        <p>Rate ranges below are indicative starting estimates for Gurugram properties; final pricing is confirmed after site inspection, exact area measurement, and system selection.</p>
+      </div>
+
+      <div class="table-wrap">
+        <table aria-label="Indicative Pricing for Advik Infracare Services">
+          <thead>
+            <tr>
+              <th>Service Category</th>
+              <th>What It Covers</th>
+              <th>Indicative Price Range</th>
+              <th>Direct Outreach</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Site Inspection &amp; Quote</strong></td>
+              <td>Moisture &amp; leak check + itemized estimate</td>
+              <td>Free Survey</td>
+              <td><a href="tel:+918700660781" class="card-link">Call 8700660781</a></td>
+            </tr>
+            <tr>
+              <td><strong>Roof &amp; Terrace Waterproofing</strong></td>
+              <td>Membrane, PU, or walkable terrace coating</td>
+              <td>₹65 – ₹175 / sq ft</td>
+              <td><a href="tel:+918700660781" class="card-link">Call 8700660781</a></td>
+            </tr>
+            <tr>
+              <td><strong>Basement Waterproofing</strong></td>
+              <td>Interior/exterior barriers, tanking &amp; drainage</td>
+              <td>₹80 – ₹200 / sq ft</td>
+              <td><a href="tel:+918700660781" class="card-link">Call 8700660781</a></td>
+            </tr>
+            <tr>
+              <td><strong>Bathroom &amp; Wet Area Tanking</strong></td>
+              <td>Under-tile waterproof barrier &amp; wet zones</td>
+              <td>₹45 – ₹120 / sq ft</td>
+              <td><a href="tel:+918700660781" class="card-link">Call 8700660781</a></td>
+            </tr>
+            <tr>
+              <td><strong>Damp Wall &amp; Exterior Care</strong></td>
+              <td>Plaster repair, damp treatment &amp; coatings</td>
+              <td>₹30 – ₹95 / sq ft</td>
+              <td><a href="tel:+918700660781" class="card-link">Call 8700660781</a></td>
+            </tr>
+            <tr>
+              <td><strong>Crack Injection, Tanks &amp; Spot Care</strong></td>
+              <td>PU/epoxy cracks, water tanks, drains &amp; joints</td>
+              <td>₹1,500+ / custom quote</td>
+              <td><a href="https://wa.me/918700660781?text=Hello%20Advik%20Infracare%2C%20please%20share%20pricing%20details%20for%20my%20property." target="_blank" rel="noopener" class="card-link">WhatsApp 8700660781</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gurugram Coverage -->
+  <section id="areas" class="process-bg">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">Service Coverage</div>
+        <h2>Gurugram &amp; Surrounding NCR Areas</h2>
+        <p>Fast response across residential sectors, villas, and commercial properties in Gurugram.</p>
+      </div>
+
+      <div class="areas-grid">
+        <div class="area-box">
+          <h3>Central, DLF &amp; Golf Course Road</h3>
+          <div class="chip-list">
+            <span class="chip">DLF Phases 1–5</span>
+            <span class="chip">Golf Course Road &amp; Ext.</span>
+            <span class="chip">Sushant Lok I–III</span>
+            <span class="chip">South City I &amp; II</span>
+            <span class="chip">Sectors 14–17 &amp; 40–58</span>
+            <span class="chip">MG Road &amp; Nirvana Country</span>
+          </div>
+        </div>
+
+        <div class="area-box">
+          <h3>New Gurugram, Dwarka Exp &amp; Sohna</h3>
+          <div class="chip-list">
+            <span class="chip">Dwarka Expressway</span>
+            <span class="chip">Sectors 76–113</span>
+            <span class="chip">Sohna Road &amp; Badshahpur</span>
+            <span class="chip">Palam Vihar &amp; Dhankot</span>
+            <span class="chip">Manesar &amp; Sector 37</span>
+            <span class="chip">Delhi NCR</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Direct Contact CTA -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-cta">
+        <div>
+          <h2>Ready to Book a Visit or Get Exact Pricing?</h2>
+          <p>Contact Advik Infracare directly on <strong>+91 8700660781</strong> for site inspections, service options, and clear quotes in Gurugram.</p>
+        </div>
+        <div class="cta-buttons">
+          <a href="tel:+918700660781" class="btn btn-primary">Call +91 8700660781</a>
+          <a href="https://wa.me/918700660781?text=Hello%20Advik%20Infracare%2C%20I%20would%20like%20to%20enquire%20about%20services%20and%20pricing." target="_blank" rel="noopener" class="btn btn-whatsapp">WhatsApp +91 8700660781</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>Advik Infracare</strong> — Waterproofing &amp; Property Care Services · Gurugram &amp; Delhi NCR
+      </div>
+      <div>
+        Contact: <a href="tel:+918700660781"><strong>+91 8700660781</strong></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Call & WhatsApp Bar -->
+  <div class="floating-bar" aria-label="Quick Contact Actions">
+    <a href="tel:+918700660781" class="btn btn-teal">Call 8700660781</a>
+    <a href="https://wa.me/918700660781?text=Hello%20Advik%20Infracare%2C%20please%20call%20me%20back." target="_blank" rel="noopener" class="btn btn-whatsapp">WhatsApp</a>
+  </div>
+
+  <script>
+    function selectService(serviceName) {
+      const selectEl = document.getElementById("serviceSelect");
+      if (selectEl) {
+        selectEl.value = serviceName;
+      }
+    }
+
+    document.getElementById("inquiryForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const name = document.getElementById("customerName").value.trim();
+      const phone = document.getElementById("customerPhone").value.trim();
+      const service = document.getElementById("serviceSelect").value;
+      const note = document.getElementById("locationNote").value.trim();
+
+      const message =
+        `Hello Advik Infracare,%0A` +
+        `Name: ${encodeURIComponent(name)}%0A` +
+        `Phone: ${encodeURIComponent(phone)}%0A` +
+        `Service: ${encodeURIComponent(service)}%0A` +
+        `Area/Size: ${encodeURIComponent(note || "Gurugram")}`;
+
+      window.open(`https://wa.me/918700660781?text=${message}`, "_blank", "noopener");
+    });
+  </script>
+</body>
+</html>
